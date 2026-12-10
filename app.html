@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - RetailPOS</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body class="app-body">
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar">
+      <a href="index.html" class="brand">RetailPOS</a>
+      <div class="tenant-name" id="tenantName"></div>
+      <nav id="appNav" class="app-nav"></nav>
+      <button class="btn btn-outline btn-block" id="logoutBtn">Logout</button>
+    </aside>
+    <div class="app-main">
+      <header class="app-topbar">
+        <button class="btn btn-outline" id="sidebarToggle">Menu</button>
+        <span id="userInfo" class="small muted"></span>
+      </header>
+      <div id="billBanner"></div>
+      <main id="view" class="view"></main>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="js/db.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/pages/dashboard.js"></script>
+  <script src="js/pages/pos.js"></script>
+  <script src="js/pages/products.js"></script>
+  <script src="js/pages/stock.js"></script>
+  <script src="js/pages/customers.js"></script>
+  <script src="js/pages/sales.js"></script>
+  <script src="js/pages/report.js"></script>
+  <script src="js/pages/users.js"></script>
+  <script src="js/pages/billing.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

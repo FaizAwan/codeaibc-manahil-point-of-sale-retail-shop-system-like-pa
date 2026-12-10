@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - RetailPOS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-body">
+  <main class="auth-card card">
+    <a href="index.html" class="brand">RetailPOS</a>
+    <h2>Create your business account</h2>
+    <p class="muted small">Start with a subscription of PKR 6,000 per month.</p>
+    <div id="signupAlert"></div>
+    <form id="signupForm" class="form">
+      <label>Business name<input name="business" required></label>
+      <label>Your name<input name="name" required></label>
+      <label>Email<input name="email" type="email" required></label>
+      <label>Password (min 6 characters)<input name="password" type="password" minlength="6" required></label>
+      <button class="btn btn-primary btn-block" type="submit">Create Account</button>
+    </form>
+    <p class="small">Already have an account? <a href="login.html">Login</a></p>
+  </main>
+  <script src="js/db.js"></script>
+  <script src="js/signup.js"></script>
+</body>
+</html>
